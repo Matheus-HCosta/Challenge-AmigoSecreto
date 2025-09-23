@@ -24,12 +24,11 @@ function updateList() {
 }
 
 function randomPick() {
-  if (friends.length < 2) {
-    alert("Adicione mais amigos ao sorteio");
+  if (friends.length < 3) {
+    alert("Adicione pelo menos 3 amigos ao sorteio");
   } else {
     let winnerIndex = Math.floor(Math.random() * friends.length);
     let winnerResult = document.getElementById("resultado");
     winnerResult.innerHTML = `O amigo sorteado é: ${friends[winnerIndex]}`;
-    winnerResult.appendChild(newWinner);
   }
 }
